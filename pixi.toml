@@ -1,0 +1,25 @@
+[workspace]
+authors = ["brandonwkerns <brandonwkerns@gmail.com>"]
+channels = ["conda-forge", "main", "r", "msys2"]
+name = "lpt-python-public"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.11.*"
+numpy = "*"
+pandas = "*"
+xarray = "*"
+cftime = "*"
+scipy = "*"
+networkx = "*"
+netcdf4 = "*"
+intake-esm = "*"
+h5py = "*"
+matplotlib = "*"
+cartopy = "*"
+gdal = "*"
+tqdm = "*"
+ipython = "*"

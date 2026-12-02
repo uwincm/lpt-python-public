@@ -12,5 +12,7 @@
 !LICENSE
 !environment.yml
 # pixi environments
+!pixi.lock
+!pixi.toml
 .pixi/*
 !.pixi/config.toml

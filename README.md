@@ -21,11 +21,10 @@ Instead, copy the directory to a local working directory
 
 Python module dependencies are documented in the environment.yml file.
 
-### Pixi
+### Pixi (recommended)
 
 To use it with Pixi (https://pixi.prefix.dev/latest/installation/):
 ```
-pixi init --import environment.yml
 pixi install
 ```
 Then run the scripts like `pixi run lpt_run.py`.
