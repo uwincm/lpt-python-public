@@ -356,7 +356,7 @@ def lpt_system_tracks_output_netcdf(fn, TIMECLUSTERS, dataset, plotting,
         this_lpt_datetimes = xr.date_range(
             start=dt1,
             end=dt2,
-            freq=str(dataset['data_time_interval'])+'H',
+            freq=str(dataset['data_time_interval'])+'h',
             calendar=this_tc['datetime'][0].calendar
         )
         cal = this_tc['datetime'][0].calendar if hasattr(this_tc['datetime'][0], 'calendar') else 'standard'
