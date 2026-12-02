@@ -1,5 +1,5 @@
 # lpt-python-public
-Updated: May 2025
+Updated: November 2026
 
 Python version of Large-Scale Precipitation Tracking (LPT): Public Release.
 This version of LPT is to be released with Kerns and Chen (2019), submitted to the Journal of Climate.
@@ -20,6 +20,18 @@ Instead, copy the directory to a local working directory
 ## Python dependencies
 
 Python module dependencies are documented in the environment.yml file.
+
+### Pixi
+
+To use it with Pixi (https://pixi.prefix.dev/latest/installation/):
+```
+pixi init --import environment.yml
+pixi install
+```
+Then run the scripts like `pixi run lpt_run.py`.
+
+
+### Conda
 
 To use it to create an Anaconda Python virtual environment:
 ```conda env create -f environment.yml -p ./env```
