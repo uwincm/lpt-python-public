@@ -691,7 +691,14 @@ def read_lp_object_properties(objid, objdir, var_list, verbose=False, fmt="/%Y/%
             if 'grid_' in var:
                 out_dict[var] = ds1[var][:]
             else:
-                out_dict[var] = to1d(ds1[var][:][idx1])
+                values = to1d(ds1[var][:][idx1])
+                # Per-object properties (area, centroid_lon, westmost_lat, ...)
+                # come back as size-1 arrays. Newer NumPy versions won't
+                # implicitly treat those as scalars, so unwrap them here.
+                # Pixel lists must stay arrays, even for a single pixel.
+                if values.size == 1 and not var.startswith('pixels_'):
+                    values = values.item()
+                out_dict[var] = values
 
     return out_dict
 
