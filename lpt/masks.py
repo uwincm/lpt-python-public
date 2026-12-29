@@ -726,9 +726,9 @@ def fill_mask_arrays(
             ),
             chunksize=1
         )
-    # Assign output to the correct location.
+    # Workers fill separate copies, so combine objects that share a time step.
     for t0, t in enumerate(dt_indices):
-        mask_arrays[mask_name][t] = output[t0]
+        mask_arrays[mask_name][t] = mask_arrays[mask_name][t].maximum(output[t0])
 
     if accumulation_hours > 0 and calc_with_accumulation_period:
 
